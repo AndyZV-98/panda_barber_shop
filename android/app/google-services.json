@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "469449569550",
+    "project_id": "panda-barber-shop",
+    "storage_bucket": "panda-barber-shop.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:469449569550:android:396ca1e94b31b9fea6535f",
+        "android_client_info": {
+          "package_name": "com.andy.pandabarber"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJR9pdJdjnktVyrBh_QIrX3MXq0KvOoa4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:469449569550:android:e8f00b0dd5eeeb33a6535f",
+        "android_client_info": {
+          "package_name": "com.example.panda_barber_shop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJR9pdJdjnktVyrBh_QIrX3MXq0KvOoa4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:469449569550:android:6d3c999d581b39b6a6535f",
+        "android_client_info": {
+          "package_name": "com.example.panda_barber_shop_fixed"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJR9pdJdjnktVyrBh_QIrX3MXq0KvOoa4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
